@@ -43,6 +43,10 @@ For Customer 1 in October 2026:
 - VAT (15%): **39.89 SAR**
 - Total bill: **305.84 SAR**
 
+## Oracle SQL script
+
+The runnable Oracle script is [`oracle_electricity_database.sql`](oracle_electricity_database.sql). It creates the tables, primary and foreign keys, a calculated cost view, sample records, and test queries. Open Oracle FreeSQL, create or open a SQL Worksheet, paste the script, and run it. The script targets Oracle Database 12c or later because it uses identity columns and virtual columns.
+
 ## ER diagram
 
 See [ERD.md](ERD.md) for the proposed logical ER diagram.
