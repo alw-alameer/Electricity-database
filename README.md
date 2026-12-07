@@ -9,7 +9,7 @@ A database mini-project that organizes customer information, electrical applianc
 
 ## Project overview
 
-The project demonstrates how electricity usage can be recorded at appliance level, converted into monthly energy consumption, priced using an illustrative rate, and summarized in a customer bill.
+The project helps users and electrical-appliance stores understand electricity consumption, identify which appliances consume the most electricity, and explore suitable energy-efficient alternatives. It records appliance-level usage, calculates monthly energy consumption and estimated costs, and summarizes the results in customer bills.
 
 ## Data sections in the report
 
