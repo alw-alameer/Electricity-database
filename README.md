@@ -52,8 +52,3 @@ The runnable Oracle script is [`oracle_electricity_database.sql`](oracle_electri
 See [ERD.md](ERD.md) for the proposed logical ER diagram.
 
 **Design note:** The PDF presents example tables and sample data rather than a complete SQL schema. The ERD therefore makes the logical links explicit: appliance-usage records connect a customer to an appliance, and monthly bills belong to a customer. These links should be confirmed against the final database implementation if a formal schema is required.
-
-## Important notes
-
-- The energy-saving power ratings and savings percentages in the report are illustrative estimates. Actual results depend on appliance model, energy label, size, settings, and usage.
-- The PDF contains example customer names and phone numbers. Keep this repository private unless those details are fictional or have been removed.
