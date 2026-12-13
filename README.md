@@ -56,7 +56,12 @@ A database mini-project that organizes customer information, electrical applianc
 - Check appliance cost and monthly bill calculations.
 - Confirm that the SQL queries and view return the expected results.
 
-### 9. Use Case Overview
+## 2. Project overview
+
+The project helps users and electrical-appliance stores understand electricity consumption, identify which appliances consume the most electricity, and explore suitable energy-efficient alternatives. It records appliance-level usage, calculates monthly energy consumption and estimated costs, and summarizes the results in customer bills.
+
+
+## 3. Use Case Overview
 
 This section describes how customers and electrical-appliance stores can use the database and its information.
 
@@ -100,11 +105,7 @@ This feature requires appliance-consumption records for multiple months. It iden
 - Help appliance stores recommend energy-efficient alternatives.
 - Encourage informed energy-saving decisions.
 
-## 2. Project overview
-
-The project helps users and electrical-appliance stores understand electricity consumption, identify which appliances consume the most electricity, and explore suitable energy-efficient alternatives. It records appliance-level usage, calculates monthly energy consumption and estimated costs, and summarizes the results in customer bills.
-
-## 3. Data sections in the report
+## 4. Data sections in the report
 
 | Section | Purpose | Main attributes shown |
 |---|---|---|
@@ -115,7 +116,7 @@ The project helps users and electrical-appliance stores understand electricity c
 | Monthly Electricity Bill | Summarizes monthly charges for each customer | Bill ID, Customer ID, Billing Month, Consumption, Energy Cost, VAT, Total |
 | Energy-Saving Alternatives | Lists more efficient alternatives | Original Appliance, Alternative, Example Power, Estimated Saving |
 
-## 4. Relationships & Cardinality
+## 5. Relationships & Cardinality
 
 The six sections in the project report are connected through the following relationships. The cardinality describes how many records in one section can be associated with records in another section.
 
@@ -155,15 +156,15 @@ For Customer 1 in October 2026:
 - VAT (15%): **39.89 SAR**
 - Total bill: **305.84 SAR**
 
-## 5. Oracle SQL script
+## 6. Oracle SQL script
 
 The runnable Oracle script is [`oracle_electricity_database.sql`](oracle_electricity_database.sql). It creates the tables, primary and foreign keys, a calculated cost view, sample records, and test queries. Open Oracle FreeSQL, create or open a SQL Worksheet, paste the script, and run it. The script targets Oracle Database 12c or later because it uses identity columns and virtual columns.
 
-## 6. ER diagram
+## 7. ER diagram
 
 See [ERD.md](ERD.md) for the proposed logical ER diagram and detailed relationship/cardinality notes.
 
-## 7. Database normalization
+## 8. Database normalization
 
 See [DATABASE_NORMALIZATION.md](DATABASE_NORMALIZATION.md) for the project's 1NF, 2NF, and 3NF review, including the design point concerning `power_watt` in the appliance-consumption table.
 
