@@ -141,3 +141,12 @@ See [ERD.md](ERD.md) for the proposed logical ER diagram and detailed relationsh
 See [DATABASE_NORMALIZATION.md](DATABASE_NORMALIZATION.md) for the project's 1NF, 2NF, and 3NF review, including the design point concerning `power_watt` in the appliance-consumption table.
 
 **Design note:** The PDF presents example tables and sample data rather than a complete SQL schema. The ERD therefore makes the logical links explicit: appliance-usage records connect a customer to an appliance, and monthly bills belong to a customer. These links should be confirmed against the final database implementation if a formal schema is required.
+
+## Project Credits
+
+**Project:** Electricity Billing & Smart Appliance Consumption System
+
+**Prepared By:**
+
+1. Alwaleed Alameer
+2. Abdullah Qasadi
