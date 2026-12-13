@@ -1,23 +1,3 @@
--- ELECTRICITY CONSUMPTION ANALYZER
--- Electricity Billing & Smart Appliance Consumption System
--- Oracle Database 12c+ / Oracle FreeSQL
---
--- PURPOSE:
--- This user-facing SQL report helps a customer review appliance usage,
--- estimate electricity costs, identify high-consuming appliances, compare
--- two months, and see the best energy-saving alternatives recorded in the DB.
---
--- IMPORTANT:
--- 1. Run oracle_electricity_database.sql once to create the database objects.
---    If the schema is already set up, DO NOT run the setup script again.
--- 2. Use the same Oracle schema that contains the project tables.
--- 3. Add your own customer/appliance usage records before running the reports.
--- 4. Edit the customer ID, report month, previous month, and rate in each
---    PARAMETERS section below.
--- 5. Run each SELECT statement separately in the SQL Worksheet.
---
--- DATA ENTRY GUIDE:
--- First, find available IDs:
 SELECT customer_id, customer_name
 FROM customers
 ORDER BY customer_id;
@@ -25,36 +5,6 @@ ORDER BY customer_id;
 SELECT appliance_id, appliance_name, power_watt
 FROM electrical_appliances
 ORDER BY appliance_id;
-
--- If you need to add a new customer, customize and run this template:
--- INSERT INTO customers (customer_id, customer_name, phone, city)
--- VALUES (4, 'Your Name', 'Your Phone', 'Your City');
--- COMMIT;
---
--- If you need to add a new appliance, customize and run this template:
--- INSERT INTO electrical_appliances
---     (appliance_id, appliance_name, power_watt, category)
--- VALUES (8, 'Your Appliance', 1500, 'Your Category');
--- COMMIT;
---
--- Record one appliance's use for a particular month.
--- Use the first day of the month in usage_month.
--- Repeat for each appliance and for each month you want to compare.
--- INSERT INTO appliance_consumption
---     (customer_id, appliance_id, usage_month, power_watt,
---      hours_per_day, days_used)
--- VALUES (1, 1, DATE '2026-11-01', 2500, 8, 30);
--- COMMIT;
---
--- The monthly kWh value is calculated automatically by the database:
--- (power_watt * hours_per_day * days_used) / 1000.
---
--- ================================================================
--- REPORT 1: MONTHLY APPLIANCE CONSUMPTION & COST
--- ================================================================
--- Edit the customer ID, month, and rate in PARAMETERS.
--- Cost estimates use the project's illustrative rate of 0.18 SAR/kWh.
--- VAT is shown separately at the sample project rate of 15%.
 
 WITH parameters AS (
     SELECT
@@ -139,14 +89,6 @@ LEFT JOIN ranked_alternatives ra
  AND ra.alternative_rank = 1
 ORDER BY consumption_rank;
 
-
--- ================================================================
--- REPORT 2: INVESTIGATE AN INCREASE IN THE ELECTRICITY BILL
--- ================================================================
--- Enter the same customer ID and the two months to compare.
--- The report ranks appliances by the change in their recorded consumption
--- and estimated cost. A positive change indicates an increase.
-
 WITH parameters AS (
     SELECT
         1 AS customer_id,
@@ -193,8 +135,6 @@ ranked_alternatives AS (
     FROM energy_saving_alternatives
 ),
 comparison AS (
-    -- Compare only appliances that have recorded usage in BOTH months.
-    -- Missing records are not assumed to mean zero consumption.
     SELECT
         pu.appliance_id,
         pu.previous_kwh,
@@ -226,13 +166,6 @@ LEFT JOIN ranked_alternatives ra
   ON ra.appliance_id = c.appliance_id
  AND ra.alternative_rank = 1
 ORDER BY estimated_change_in_cost_sar DESC, a.appliance_name;
-
-
--- ================================================================
--- REPORT 3: CUSTOMER MONTHLY BILL SUMMARY
--- ================================================================
--- Edit the customer ID and billing month to view the stored bill record.
--- A row appears only if a monthly bill has been entered for that month.
 
 WITH parameters AS (
     SELECT
