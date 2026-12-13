@@ -56,6 +56,50 @@ A database mini-project that organizes customer information, electrical applianc
 - Check appliance cost and monthly bill calculations.
 - Confirm that the SQL queries and view return the expected results.
 
+### 9. Use Case Overview
+
+This section describes how customers and electrical-appliance stores can use the database and its information.
+
+#### System Actors
+
+| Actor | Description |
+|---|---|
+| Customer / User | Monitors electricity consumption, reviews monthly bills, and identifies appliances with high electricity usage. |
+| Electrical Appliance Store | Uses appliance information and consumption comparisons to help customers explore energy-efficient alternatives. |
+
+#### Main Use Cases
+
+| # | Use Case | Description |
+|---|---|---|
+| 1 | View Appliance Information | View electrical appliance details and power ratings. |
+| 2 | Record Appliance Usage | Record appliance operating hours and usage days. |
+| 3 | Calculate Electricity Consumption | Calculate monthly electricity consumption in kWh. |
+| 4 | Calculate Electricity Cost | Estimate the electricity cost associated with each appliance's consumption. |
+| 5 | View Monthly Electricity Bill | Review monthly consumption and billing details. |
+| 6 | Identify High-Consumption Appliances | Identify appliances with the highest recorded electricity consumption. |
+| 7 | Investigate Electricity Bill Increases | Compare appliance consumption across months to identify which appliances contributed most to an increase in estimated electricity costs. |
+| 8 | Explore Energy-Saving Alternatives | Find more energy-efficient alternatives that may help reduce electricity consumption. |
+
+#### Electricity Bill Increase Investigation
+
+When a customer notices an unexpected increase in an electricity bill, the database can help investigate the increase by:
+
+1. Comparing each appliance's recorded consumption in the current month with previous months.
+2. Identifying appliances whose recorded consumption has increased.
+3. Calculating the estimated cost associated with each appliance's consumption.
+4. Highlighting the appliances that contributed most to the increase in recorded consumption and estimated costs.
+5. Showing energy-saving alternatives that may help reduce future electricity costs.
+
+This feature requires appliance-consumption records for multiple months. It identifies the largest contributors based on the recorded data; it does not independently prove the cause of a bill increase.
+
+#### Expected Benefits
+
+- Help users understand their electricity consumption.
+- Identify appliances with high or increasing electricity usage.
+- Support investigation of unexpected increases in electricity bills.
+- Help appliance stores recommend energy-efficient alternatives.
+- Encourage informed energy-saving decisions.
+
 ## 2. Project overview
 
 The project helps users and electrical-appliance stores understand electricity consumption, identify which appliances consume the most electricity, and explore suitable energy-efficient alternatives. It records appliance-level usage, calculates monthly energy consumption and estimated costs, and summarizes the results in customer bills.
