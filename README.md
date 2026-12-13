@@ -2,17 +2,70 @@
 
 A database mini-project that organizes customer information, electrical appliances, appliance usage, electricity-cost calculations, monthly bills, and energy-saving alternatives.
 
-## Project contents
+## 1. Project contents
 
-- `Mini_project _electricity.pdf` — original project report.
-- `ERD.md` — proposed logical Entity Relationship Diagram and relationship notes.
-- `DATABASE_NORMALIZATION.md` — explanation of 1NF, 2NF, and 3NF as applied to this project.
+1. `Mini_project _electricity.pdf` — original project report.
+2. `oracle_electricity_database.sql` — Oracle SQL script for creating the database objects and sample data.
+3. `ERD.md` — proposed logical Entity Relationship Diagram and relationship notes.
+4. `DATABASE_NORMALIZATION.md` — explanation of 1NF, 2NF, and 3NF as applied to this project.
 
-## Project overview
+## Database Development Lifecycle
+
+### 1. Database Planning
+- Define the purpose of the electricity database.
+- Identify the target users, including customers and electrical-appliance stores.
+- Establish the project scope and main objectives.
+
+### 2. Requirements Collection and Analysis
+- Identify the customer information to be stored.
+- Determine the electrical appliance details required.
+- Define the electricity consumption, cost calculation, and monthly billing requirements.
+- Identify the need to provide energy-saving alternatives.
+
+### 3. Conceptual Database Design
+- Identify the six data sections in the project.
+- Define the main entities and their attributes.
+- Identify how customers, appliances, consumption records, bills, and alternatives are related.
+- Prepare the Entity Relationship Diagram (ERD).
+
+### 4. Logical Database Design
+- Organize the entities into relational tables.
+- Define Primary Keys and Foreign Keys.
+- Specify Relationships and Cardinality.
+- Review the database structure using 1NF, 2NF, and 3NF principles.
+
+### 5. Physical Database Design
+- Select Oracle Database as the database platform.
+- Define suitable Oracle data types.
+- Specify primary-key, foreign-key, and other integrity constraints.
+- Plan the database objects, including tables and the calculated cost view.
+
+### 6. Database Implementation
+- Write the Oracle SQL statements.
+- Create the database tables and relationships.
+- Create the appliance electricity cost view.
+
+### 7. Data Insertion
+- Insert sample customer and appliance records.
+- Add appliance-consumption records and monthly bill data.
+- Insert energy-saving alternative records.
+
+### 8. Database Testing
+- Test primary-key and foreign-key constraints.
+- Verify monthly electricity consumption calculations.
+- Check appliance cost and monthly bill calculations.
+- Confirm that the SQL queries and view return the expected results.
+
+### 9. Documentation and Maintenance
+- Document the database tables, relationships, and calculations.
+- Keep the ERD and SQL documentation consistent with the implementation.
+- Update the database when project requirements change.
+
+## 2. Project overview
 
 The project helps users and electrical-appliance stores understand electricity consumption, identify which appliances consume the most electricity, and explore suitable energy-efficient alternatives. It records appliance-level usage, calculates monthly energy consumption and estimated costs, and summarizes the results in customer bills.
 
-## Data sections in the report
+## 3. Data sections in the report
 
 | Section | Purpose | Main attributes shown |
 |---|---|---|
@@ -23,7 +76,7 @@ The project helps users and electrical-appliance stores understand electricity c
 | Monthly Electricity Bill | Summarizes monthly charges for each customer | Bill ID, Customer ID, Billing Month, Consumption, Energy Cost, VAT, Total |
 | Energy-Saving Alternatives | Lists more efficient alternatives | Original Appliance, Alternative, Example Power, Estimated Saving |
 
-## Relationships & Cardinality
+## 4. Relationships & Cardinality
 
 The six sections in the project report are connected through the following relationships. The cardinality describes how many records in one section can be associated with records in another section.
 
@@ -63,15 +116,15 @@ For Customer 1 in October 2026:
 - VAT (15%): **39.89 SAR**
 - Total bill: **305.84 SAR**
 
-## Oracle SQL script
+## 5. Oracle SQL script
 
 The runnable Oracle script is [`oracle_electricity_database.sql`](oracle_electricity_database.sql). It creates the tables, primary and foreign keys, a calculated cost view, sample records, and test queries. Open Oracle FreeSQL, create or open a SQL Worksheet, paste the script, and run it. The script targets Oracle Database 12c or later because it uses identity columns and virtual columns.
 
-## ER diagram
+## 6. ER diagram
 
 See [ERD.md](ERD.md) for the proposed logical ER diagram and detailed relationship/cardinality notes.
 
-## Database normalization
+## 7. Database normalization
 
 See [DATABASE_NORMALIZATION.md](DATABASE_NORMALIZATION.md) for the project's 1NF, 2NF, and 3NF review, including the design point concerning `power_watt` in the appliance-consumption table.
 
