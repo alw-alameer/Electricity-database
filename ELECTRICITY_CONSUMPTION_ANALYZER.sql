@@ -193,12 +193,14 @@ ranked_alternatives AS (
     FROM energy_saving_alternatives
 ),
 comparison AS (
+    -- Compare only appliances that have recorded usage in BOTH months.
+    -- Missing records are not assumed to mean zero consumption.
     SELECT
-        COALESCE(cu.appliance_id, pu.appliance_id) AS appliance_id,
-        NVL(pu.previous_kwh, 0) AS previous_kwh,
-        NVL(cu.current_kwh, 0) AS current_kwh
+        pu.appliance_id,
+        pu.previous_kwh,
+        cu.current_kwh
     FROM previous_usage pu
-    FULL OUTER JOIN current_usage cu
+    JOIN current_usage cu
       ON cu.appliance_id = pu.appliance_id
 )
 SELECT
