@@ -9,7 +9,6 @@ A database mini-project that organizes customer information, electrical applianc
 2. `oracle_electricity_database.sql` — Oracle SQL script for creating the database objects and sample data.
 3. `ERD.md` — proposed logical Entity Relationship Diagram and relationship notes.
 4. `DATABASE_NORMALIZATION.md` — explanation of 1NF, 2NF, and 3NF as applied to this project.
-5. `ELECTRICITY_CONSUMPTION_ANALYZER.sql` — user-facing Oracle reports for monthly appliance consumption, estimated costs, bill-increase investigation, and energy-saving alternatives.
 
 ## Database Development Lifecycle
 
@@ -142,27 +141,6 @@ See [ERD.md](ERD.md) for the proposed logical ER diagram and detailed relationsh
 See [DATABASE_NORMALIZATION.md](DATABASE_NORMALIZATION.md) for the project's 1NF, 2NF, and 3NF review, including the design point concerning `power_watt` in the appliance-consumption table.
 
 **Design note:** The PDF presents example tables and sample data rather than a complete SQL schema. The ERD therefore makes the logical links explicit: appliance-usage records connect a customer to an appliance, and monthly bills belong to a customer. These links should be confirmed against the final database implementation if a formal schema is required.
-
-## 9. Electricity Consumption Analyzer
-
-The [`ELECTRICITY_CONSUMPTION_ANALYZER.sql`](ELECTRICITY_CONSUMPTION_ANALYZER.sql) file helps customers use the database to understand their own appliance electricity consumption.
-
-It provides:
-- A monthly report ranking appliances from highest to lowest consumption.
-- Estimated appliance electricity costs, VAT, and total cost using the editable sample rates.
-- A comparison between two months to identify appliances with increased recorded consumption and estimated cost.
-- The best energy-saving alternative recorded for each appliance, with estimated energy and cost savings.
-
-**How to use:**
-1. Run [`oracle_electricity_database.sql`](oracle_electricity_database.sql) once to create the database objects and sample records. If the tables already exist in your schema, do not run the setup script again.
-2. Open `ELECTRICITY_CONSUMPTION_ANALYZER.sql` in Oracle FreeSQL using the same schema.
-3. Run the two lookup queries at the top to find your `customer_id` and the available `appliance_id` values.
-4. Add your own appliance-usage records to `APPLIANCE_CONSUMPTION`. The file contains an INSERT template in comments; customize it with your customer ID, appliance ID, month, power, hours per day, and days used, then run the INSERT and COMMIT.
-5. Enter your customer ID and report month in the PARAMETERS section of Report 1, then run that SELECT statement to see monthly consumption, estimated costs, and alternatives.
-6. To investigate a bill increase, enter the customer ID and the previous and current months in Report 2. Add usage records for both months before running the comparison; the report compares only appliances with recorded data in both months and does not treat missing records as zero consumption.
-7. Enter the customer ID and billing month in Report 3 to view a saved monthly bill, if one has been recorded.
-
-**Important:** This is a SQL-based analysis tool, not a graphical application. Users interact with it through an Oracle SQL Worksheet. The analyzer reads the data already stored in the database; users must enter accurate appliance usage records for meaningful results. The sample electricity rate (0.18 SAR/kWh) and VAT (15%) are editable project-example values, not a statement of current utility tariffs. Estimated savings are based on the alternative percentages recorded in the database and are not guaranteed.
 
 ## Project Credits
 
