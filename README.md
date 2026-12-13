@@ -9,53 +9,6 @@ A database mini-project that organizes customer information, electrical applianc
 3. `ERD.md` — proposed logical Entity Relationship Diagram and relationship notes.
 4. `DATABASE_NORMALIZATION.md` — explanation of 1NF, 2NF, and 3NF as applied to this project.
 
-## Database Development Lifecycle
-
-### 1. Database Planning
-- Define the purpose of the electricity database.
-- Identify the target users, including customers and electrical-appliance stores.
-- Establish the project scope and main objectives.
-
-### 2. Requirements Collection and Analysis
-- Identify the customer information to be stored.
-- Determine the electrical appliance details required.
-- Define the electricity consumption, cost calculation, and monthly billing requirements.
-- Identify the need to provide energy-saving alternatives.
-
-### 3. Conceptual Database Design
-- Identify the six data sections in the project.
-- Define the main entities and their attributes.
-- Identify how customers, appliances, consumption records, bills, and alternatives are related.
-- Prepare the Entity Relationship Diagram (ERD).
-
-### 4. Logical Database Design
-- Organize the entities into relational tables.
-- Define Primary Keys and Foreign Keys.
-- Specify Relationships and Cardinality.
-- Review the database structure using 1NF, 2NF, and 3NF principles.
-
-### 5. Physical Database Design
-- Select Oracle Database as the database platform.
-- Define suitable Oracle data types.
-- Specify primary-key, foreign-key, and other integrity constraints.
-- Plan the database objects, including tables and the calculated cost view.
-
-### 6. Database Implementation
-- Write the Oracle SQL statements.
-- Create the database tables and relationships.
-- Create the appliance electricity cost view.
-
-### 7. Data Insertion
-- Insert sample customer and appliance records.
-- Add appliance-consumption records and monthly bill data.
-- Insert energy-saving alternative records.
-
-### 8. Database Testing
-- Test primary-key and foreign-key constraints.
-- Verify monthly electricity consumption calculations.
-- Check appliance cost and monthly bill calculations.
-- Confirm that the SQL queries and view return the expected results.
-
 ## 2. Project overview
 
 The project helps users and electrical-appliance stores understand electricity consumption, identify which appliances consume the most electricity, and explore suitable energy-efficient alternatives. It records appliance-level usage, calculates monthly energy consumption and estimated costs, and summarizes the results in customer bills.
