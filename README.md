@@ -159,7 +159,7 @@ It provides:
 3. Run the two lookup queries at the top to find your `customer_id` and the available `appliance_id` values.
 4. Add your own appliance-usage records to `APPLIANCE_CONSUMPTION`. The file contains an INSERT template in comments; customize it with your customer ID, appliance ID, month, power, hours per day, and days used, then run the INSERT and COMMIT.
 5. Enter your customer ID and report month in the PARAMETERS section of Report 1, then run that SELECT statement to see monthly consumption, estimated costs, and alternatives.
-6. To investigate a bill increase, enter the customer ID and the previous and current months in Report 2. Add usage records for both months before running the comparison.
+6. To investigate a bill increase, enter the customer ID and the previous and current months in Report 2. Add usage records for both months before running the comparison; the report compares only appliances with recorded data in both months and does not treat missing records as zero consumption.
 7. Enter the customer ID and billing month in Report 3 to view a saved monthly bill, if one has been recorded.
 
 **Important:** This is a SQL-based analysis tool, not a graphical application. Users interact with it through an Oracle SQL Worksheet. The analyzer reads the data already stored in the database; users must enter accurate appliance usage records for meaningful results. The sample electricity rate (0.18 SAR/kWh) and VAT (15%) are editable project-example values, not a statement of current utility tariffs. Estimated savings are based on the alternative percentages recorded in the database and are not guaranteed.
