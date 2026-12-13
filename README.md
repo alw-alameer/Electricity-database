@@ -9,6 +9,7 @@ A database mini-project that organizes customer information, electrical applianc
 2. `oracle_electricity_database.sql` — Oracle SQL script for creating the database objects and sample data.
 3. `ERD.md` — proposed logical Entity Relationship Diagram and relationship notes.
 4. `DATABASE_NORMALIZATION.md` — explanation of 1NF, 2NF, and 3NF as applied to this project.
+5. `DATABASE_TESTING.sql` — read-only Oracle tests and a report of the top-consuming appliances with their best recorded energy-saving alternatives.
 
 ## Database Development Lifecycle
 
@@ -141,6 +142,21 @@ See [ERD.md](ERD.md) for the proposed logical ER diagram and detailed relationsh
 See [DATABASE_NORMALIZATION.md](DATABASE_NORMALIZATION.md) for the project's 1NF, 2NF, and 3NF review, including the design point concerning `power_watt` in the appliance-consumption table.
 
 **Design note:** The PDF presents example tables and sample data rather than a complete SQL schema. The ERD therefore makes the logical links explicit: appliance-usage records connect a customer to an appliance, and monthly bills belong to a customer. These links should be confirmed against the final database implementation if a formal schema is required.
+
+## 9. Database Testing Tool
+
+The read-only testing script is [`DATABASE_TESTING.sql`](DATABASE_TESTING.sql). Run the main Oracle setup script first, then run the testing script in the same Oracle schema.
+
+The tool checks the required tables and cost view, primary and foreign keys, referential integrity, consumption and cost calculations, VAT and bill totals, billing-month uniqueness, energy-saving alternative data, and business-rule constraints. It also produces a separate report showing the top three electricity-consuming appliances for each customer and month, together with the best recorded energy-saving alternative and estimated savings.
+
+**How to use:**
+1. Run [`oracle_electricity_database.sql`](oracle_electricity_database.sql) successfully in Oracle FreeSQL.
+2. Open `DATABASE_TESTING.sql` in a SQL Worksheet connected to the same schema.
+3. Run the complete script.
+4. Review the first result set for PASS / FAIL results.
+5. Review the second result set for the top-consuming appliances and their recommended alternatives.
+
+The testing script uses SELECT statements only and does not change database records or objects. Estimated savings depend on the percentages stored for each alternative and the illustrative project rate of 0.18 SAR/kWh.
 
 ## Project Credits
 
