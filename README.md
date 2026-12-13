@@ -6,6 +6,7 @@ A database mini-project that organizes customer information, electrical applianc
 
 - `Mini_project _electricity.pdf` — original project report.
 - `ERD.md` — proposed logical Entity Relationship Diagram and relationship notes.
+- `DATABASE_NORMALIZATION.md` — explanation of 1NF, 2NF, and 3NF as applied to this project.
 
 ## Project overview
 
@@ -69,5 +70,9 @@ The runnable Oracle script is [`oracle_electricity_database.sql`](oracle_electri
 ## ER diagram
 
 See [ERD.md](ERD.md) for the proposed logical ER diagram and detailed relationship/cardinality notes.
+
+## Database normalization
+
+See [DATABASE_NORMALIZATION.md](DATABASE_NORMALIZATION.md) for the project's 1NF, 2NF, and 3NF review, including the design point concerning `power_watt` in the appliance-consumption table.
 
 **Design note:** The PDF presents example tables and sample data rather than a complete SQL schema. The ERD therefore makes the logical links explicit: appliance-usage records connect a customer to an appliance, and monthly bills belong to a customer. These links should be confirmed against the final database implementation if a formal schema is required.
