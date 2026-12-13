@@ -9,6 +9,24 @@ A database mini-project that organizes customer information, electrical applianc
 3. `ERD.md` — proposed logical Entity Relationship Diagram and relationship notes.
 4. `DATABASE_NORMALIZATION.md` — explanation of 1NF, 2NF, and 3NF as applied to this project.
 
+## Database Development Lifecycle
+
+### 1. Database Planning
+
+### 2. Requirements Collection and Analysis
+
+### 3. Conceptual Database Design
+
+### 4. Logical Database Design
+
+### 5. Physical Database Design
+
+### 6. Database Implementation
+
+### 7. Data Insertion
+
+### 8. Database Testing
+
 ## 2. Project overview
 
 The project helps users and electrical-appliance stores understand electricity consumption, identify which appliances consume the most electricity, and explore suitable energy-efficient alternatives. It records appliance-level usage, calculates monthly energy consumption and estimated costs, and summarizes the results in customer bills.
