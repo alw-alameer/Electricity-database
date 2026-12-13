@@ -56,11 +56,6 @@ A database mini-project that organizes customer information, electrical applianc
 - Check appliance cost and monthly bill calculations.
 - Confirm that the SQL queries and view return the expected results.
 
-### 9. Documentation and Maintenance
-- Document the database tables, relationships, and calculations.
-- Keep the ERD and SQL documentation consistent with the implementation.
-- Update the database when project requirements change.
-
 ## 2. Project overview
 
 The project helps users and electrical-appliance stores understand electricity consumption, identify which appliances consume the most electricity, and explore suitable energy-efficient alternatives. It records appliance-level usage, calculates monthly energy consumption and estimated costs, and summarizes the results in customer bills.
