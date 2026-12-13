@@ -78,7 +78,3 @@ For this reason, the current design should be described as **structured to suppo
 - Uses primary and foreign keys to connect related records.
 - Calculates appliance cost through a view instead of storing a repeated derived value.
 - Makes the database easier to maintain and extend.
-
-## Scope note
-
-The project report presents sample data sections rather than a complete formal relational schema. This normalization review is based on the current `oracle_electricity_database.sql` implementation and the six sections listed in the report. It is a design explanation, not a claim that the database has undergone an automated normalization audit.
