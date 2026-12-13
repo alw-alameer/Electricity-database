@@ -1,6 +1,5 @@
 # Electricity Billing & Smart Appliance Consumption System
 
-**إعداد:** الوليد الأمير وعبدالله قصادي
 
 A database mini-project that organizes customer information, electrical appliances, appliance usage, electricity-cost calculations, monthly bills, and energy-saving alternatives.
 
