@@ -148,9 +148,7 @@ Access the **Electricity Consumption Analyzer** web application:
 
 The application allows users to record appliance usage, review electricity consumption, view dashboard summaries, and explore energy-saving information.
 
-**Access note:** The application is configured for public access without a sign-in requirement.
 
-**Design note:** The PDF presents example tables and sample data rather than a complete SQL schema. The ERD therefore makes the logical links explicit: appliance-usage records connect a customer to an appliance, and monthly bills belong to a customer. These links should be confirmed against the final database implementation if a formal schema is required.
 
 ## Project Credits
 
