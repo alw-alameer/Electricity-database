@@ -128,7 +128,7 @@ For Customer 1 in October 2026:
 - VAT (15%): **39.89 SAR**
 - Total bill: **305.84 SAR**
 
-## 8. Database normalization
+## 6. Database normalization
 
 See [DATABASE_NORMALIZATION.md](DATABASE_NORMALIZATION.md) for the project's 1NF, 2NF, and 3NF review, including the design point concerning `power_watt` in the appliance-consumption table.
 
@@ -136,9 +136,9 @@ See [DATABASE_NORMALIZATION.md](DATABASE_NORMALIZATION.md) for the project's 1NF
 
 See [ERD.md](ERD.md) for the proposed logical ER diagram and detailed relationship/cardinality notes.
 
-## 8. Database normalization
+## 8. Oracle SQL script
 
-See [DATABASE_NORMALIZATION.md](DATABASE_NORMALIZATION.md) for the project's 1NF, 2NF, and 3NF review, including the design point concerning `power_watt` in the appliance-consumption table.
+The runnable Oracle script is [`oracle_electricity_database.sql`](oracle_electricity_database.sql). It creates the tables, primary and foreign keys, a calculated cost view, sample records, and test queries. Open Oracle FreeSQL, create or open a SQL Worksheet, paste the script, and run it. The script targets Oracle Database 12c or later because it uses identity columns and virtual columns.
 
 ## 9. Live Application Link
 
